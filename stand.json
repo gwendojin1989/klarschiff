@@ -1,0 +1,15 @@
+{
+ "format": 1,
+ "name": "Klarschiff-Stand",
+ "version": "0.9.19",
+ "file": "Klarschiff-0.9.19.zip",
+ "size": 940824,
+ "sha256": "946b718d50a01647623a374ed46ab5a2bcfd32a60296dcf1613ac40b72c3947d",
+ "from": "0.9.11",
+ "built": "2026-12-24T01:40:50",
+ "notes": [
+  "Neu unter „Aufräumen“: Leere Ordner. Klarschiff sucht in Desktop, Downloads, Dokumente, Bilder, Videos und Musik nach Ordnern, in denen nichts mehr liegt – gleich, wer sie geleert hat.",
+  "Entfernt wird erst auf deinen Klick und nur, was eine frische Suche als leer bestätigt. Im Logbuch lässt es sich zurücknehmen. In „Dokumente“ ist nichts vorausgewählt.",
+  "Ordner, die nur leer aussehen (darin liegt eine versteckte Datei von Windows), werden erklärt und bleiben stehen. Ordner von Programmen und Projekten übergeht die Suche."
+ ]
+}
