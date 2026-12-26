@@ -1,15 +1,20 @@
 {
  "format": 1,
  "name": "Klarschiff-Stand",
- "version": "0.9.19",
- "file": "Klarschiff-0.9.19.zip",
- "size": 940824,
- "sha256": "946b718d50a01647623a374ed46ab5a2bcfd32a60296dcf1613ac40b72c3947d",
+ "version": "0.9.25",
+ "file": "Klarschiff-0.9.25.zip",
+ "size": 1025033,
+ "sha256": "6aefe24c4a6e3e185ec1de6017a2352e103b83043cae4b4401c97a66ecb712a2",
  "from": "0.9.11",
- "built": "2026-12-24T01:40:50",
+ "built": "2026-12-26T22:39:22",
  "notes": [
-  "Neu unter „Aufräumen“: Leere Ordner. Klarschiff sucht in Desktop, Downloads, Dokumente, Bilder, Videos und Musik nach Ordnern, in denen nichts mehr liegt – gleich, wer sie geleert hat.",
-  "Entfernt wird erst auf deinen Klick und nur, was eine frische Suche als leer bestätigt. Im Logbuch lässt es sich zurücknehmen. In „Dokumente“ ist nichts vorausgewählt.",
-  "Ordner, die nur leer aussehen (darin liegt eine versteckte Datei von Windows), werden erklärt und bleiben stehen. Ordner von Programmen und Projekten übergeht die Suche."
+  "Die Seite „Startdauer“ zeigt jetzt jeden Start – auch dann, wenn Windows ihn nicht ausgemessen hat. Gewöhnlich misst Windows jeden frischen Start selbst. Auf manchen PCs ist diese Messung abgeschaltet, meist durch ein Tuning-Programm; die Seite blieb dann beim letzten gemessenen Start stehen. Jetzt liest Klarschiff auch für frische Starts selbst aus dem Protokoll von Windows, wann die Anmeldung vermerkt wurde und wann der Desktop startete. Solche Starts haben im Verlauf einen schraffierten Balken. Die Zeiten merkt sich Klarschiff wie die der Schnellstarts in „schnellstarts.json“ im Datenordner – nur Zahlen und Zeitpunkte. Gesendet wird nichts.",
+  "Misst Windows den Start nicht mehr aus, sagt Klarschiff das, mit dem Grund, soweit er sich lesen lässt: Der Diagnosedienst von Windows ist abgeschaltet, sein Protokoll ist aus, oder eine Richtlinie schaltet die Diagnose ab. Der Knopf „Messung wieder einschalten“ stellt genau diese Stellen zurück auf den Stand, den Windows mitbringt – nur auf Klick, mit Eintrag im Logbuch, dort zurücknehmbar. Danach misst Windows ab dem nächsten Neustart wieder selbst, mit Abschnitten und mit der Liste, was gebremst hat. Das ist die einzige Stelle, an der Klarschiff den Starttyp eines Dienstes ändert, und nur in diese Richtung. Von sich aus schaltet Klarschiff weiterhin keinen Dienst ab; nur wer diesen Schritt im Logbuch zurücknimmt, bekommt den Stand von vorher wieder. Nach dem Einschalten sagt die Seite, seit wann die Messung wieder läuft und ob der nächste Start schon gemessen wurde.",
+  "Gegenprobe: Unter dem letzten Start, den Windows gemessen hat, steht jetzt, was Klarschiff zu demselben Start selbst gelesen hat. Beides muss zusammenpassen – die Messung von Windows und dazu die Wartezeit an der Anmeldung ergeben die Stelle, an der der Desktop startet.",
+  "Energie: Viele Geräte setzen dem Prozessor nach jedem Start für etwa eine Minute eine Grenze. Das zählte bisher als Bremsung und machte aus einem Vermerk je Start einen dauerhaft orangen Punkt, an dem sich nichts ändern ließ. Jetzt unterscheidet Klarschiff: Vermerke kurz nach einem Start oder dem Aufwachen sind eine Auskunft; orange wird es nur noch für Bremsen im laufenden Betrieb. Auch „in diesem Moment begrenzt“ ist erst orange, wenn die Grenze unter der Hälfte des Nenntakts liegt, und nennt am Netzteil die Gründe, die infrage kommen.",
+  "Energie: Stellt eine geplante Aufgabe oder ein Autostart-Eintrag den Energieplan bei jedem Start um (ein Aufruf des Energie-Werkzeugs von Windows), erkennt Klarschiff das jetzt. Es steht auf den Seiten „Energie“ und „Geplante Aufgaben“, und „Empfehlung übernehmen“ schaltet die Aufgabe mit aus – so wie unter „Autostart“, im Logbuch zurücknehmbar. Vorher hielt die Umstellung auf „Ausbalanciert“ nur bis zum nächsten Start. Vom Aufruf liest Klarschiff nur, ob und auf welchen Plan er umstellt; gezeigt wird er nicht.",
+  "Programme aktualisieren: Schaltet eine Aktualisierung einen Autostart wieder ein, der vorher aus war, meldet Klarschiff das gleich danach und stellt es auf Klick wieder so wie vorher. Und statt „Code -1978335212“ steht jetzt da, was los ist: Die Paketverwaltung führt das Programm in ihrer Liste, findet es beim Aktualisieren aber nicht – zu tun ist nichts.",
+  "Windows-Updates: Bei den monatlichen Sammelupdates nennt Windows als Größe die Summe aller Varianten, etwa „bis 90 GB“. Geladen wird davon nur der Teil, der zum PC passt. So eine Zahl zeigt Klarschiff nicht mehr. Bei Treibern steht jetzt dabei, ob Windows sie auch von selbst einspielt oder nur auf Wunsch.",
+  "Kleineres: Unter „Was läuft gerade“ stehen keine schon beendeten Prozesse mehr (so blieb das Setup nach dem Einrichten in der Liste), und GameInput, die Spieldienste von Microsoft und das Programm zur Killer-Netzwerkkarte heißen verständlich. Im Internet-Check steht „Funkstrecke zum Router“ statt „verbunden mit“: Das ist das Tempo im Haus, nicht das des Anschlusses. „Dein Gerät“ sagt „Letzter Start“, denn auch das Einschalten mit Schnellstart zählt. Aus den Namen geplanter Aufgaben fällt die Kennung des Benutzerkontos heraus. Das Setup zählt in seiner Begrüßung nicht mehr „Dateien sortieren“ auf; das ist seit 0.9.14 ein Zusatz."
  ]
 }
